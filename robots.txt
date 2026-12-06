@@ -1,0 +1,5 @@
+# Lets every search engine visit the whole site, and tells it where the page list is.
+User-agent: *
+Allow: /
+
+Sitemap: https://gardenofeden-studios.com/sitemap.xml

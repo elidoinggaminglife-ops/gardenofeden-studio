@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Garden of Eden Web Studio</title>
+  <meta name="description" content="Custom website design, online stores and booking, lead generation, student portfolios, and ongoing care plans. Accessible by design.">
+  <meta name="theme-color" content="#1c3a2c">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <!-- Link previews (what shows when someone shares a link to this page) -->
+  <meta property="og:site_name" content="Garden of Eden Web Studio">
+  <meta property="og:title" content="Services | Garden of Eden Web Studio">
+  <meta property="og:description" content="Custom website design, online stores and booking, lead generation, student portfolios, and ongoing care plans. Accessible by design.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://gardenofeden-studios.com/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Garden of Eden Web Studio: clear, fast, accessible websites for small businesses">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <svg class="visually-hidden" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="logo" viewBox="0 0 40 40"><path d="M20 13.5c-2.6-2-6.6-2.6-9.6-.8C6.6 15 5.2 19.9 6.2 25c1.2 6 5.6 11.5 9.4 11.5 1.7 0 2.7-.8 4.4-.8s2.7.8 4.4.8c3.8 0 8.2-5.5 9.4-11.5 1-5.1-.4-10-4.2-12.3-3-1.8-7-1.2-9.6.8z" fill="#b23a2b"/><path d="M20 13.5c0-3 .8-5.6 2.6-7.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M21.5 9.5c1.2-4 5-6.5 9.8-6-.9 4.2-4.6 6.8-9.8 6z" fill="#4f8a5b"/><path d="M11.5 21c.4-2.6 1.8-4.4 3.8-5.2" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2.8l2.4 11.6a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.3L21 7H6.1"/></symbol>
+    <symbol id="i-page" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+    <symbol id="i-form" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></symbol>
+    <symbol id="i-contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5L12 14 2 9.5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/><path d="M22 9.5V15"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+        <span class="brand-name">Garden of Eden <small>Web Studio</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-cta"><a class="btn" href="contact.html">Get a free mockup</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container page-header-grid">
+        <div>
+          <p class="eyebrow">Services</p>
+          <h1 id="page-title">Everything a small business website needs. Nothing it doesn&rsquo;t.</h1>
+          <p class="lead">Whether you need a simple five-page site, a full online store, or a portfolio for school, we build it to look professional, load fast, and turn visitors into customers.</p>
+        </div>
+        <div class="page-header-side">
+          <nav class="header-card" aria-label="Services on this page">
+            <p class="list-title">Jump to a service</p>
+            <ul class="service-jump">
+              <li><a href="#design-build"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layout"/></svg></span>Design &amp; build</a></li>
+              <li><a href="#stores-booking"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg></span>Stores &amp; booking</a></li>
+              <li><a href="#service-pages"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-page"/></svg></span>Service pages</a></li>
+              <li><a href="#lead-generation"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-target"/></svg></span>Lead generation</a></li>
+              <li><a href="#trust"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>Trust builders</a></li>
+              <li><a href="#email-social"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></span>Email &amp; social</a></li>
+              <li><a href="#student-portfolios"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cap"/></svg></span>Student portfolios</a></li>
+              <li><a href="#care-plans"><span class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg></span>Care plans</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Our services">
+      <div class="container">
+
+        <article class="service-row" id="design-build">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layout"/></svg></div>
+            <h2>Custom website design &amp; build</h2>
+            <p>A professional site designed around your business and your customers, from a few simple pages to a full multi-page site.</p>
+            <p class="service-for"><strong>Great for:</strong> any business that needs a professional home online, or has outgrown a do-it-yourself site.</p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>Custom, mobile-first design that matches your brand</li>
+              <li>As many pages as you need, from 3 to 30+</li>
+              <li>Search-friendly setup: page titles, descriptions, and clean structure Google can read</li>
+              <li>Easy-to-edit content, so simple changes don&rsquo;t need a developer</li>
+              <li>Speed tuning and image compression on every page</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="stores-booking">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg></div>
+            <h2>Online stores &amp; booking tools</h2>
+            <p>Sell products or take appointments online. We build on <strong>Shopify</strong>, <strong>Squarespace</strong>, and <strong>WordPress</strong>, and help you choose the right one for your business and budget.</p>
+            <p class="service-for"><strong>Great for:</strong> clothing brands, makers, boutiques, salons, groomers, studios, and anyone who takes appointments.</p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>Product pages with size and color options that work for every shopper</li>
+              <li>Secure checkout, payments, shipping, and tax setup</li>
+              <li>Appointment booking with automatic confirmations and reminders</li>
+              <li>Shipping, returns, and policy pages</li>
+              <li>A training session so you can add products and manage orders yourself</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="service-pages">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-page"/></svg></div>
+            <h2>Service &amp; product pages</h2>
+            <p>Clear pages that explain exactly what you offer, with photos, pricing or quote requests, and an obvious next step on every page.</p>
+            <p class="service-for"><strong>Great for:</strong> every business, especially ones that offer several services or product lines.</p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>One page per service, so customers (and Google) find exactly what they searched for</li>
+              <li>Photos with descriptive alt text</li>
+              <li>Pricing tables or &ldquo;Request a quote&rdquo; buttons</li>
+              <li>A clear call to action: call, book, buy, or get a quote</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="lead-generation">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-target"/></svg></div>
+            <h2>Lead generation features</h2>
+            <p>Turn visitors into phone calls, quote requests, and booked jobs. These features matter most for service businesses, where one new job can pay for the whole site.</p>
+            <p class="service-for"><strong>Great for:</strong> cleaners, landscapers, tutors, photographers, salons, and other service businesses.</p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>Contact and quote request forms that work on any phone</li>
+              <li>Click-to-call buttons on every page</li>
+              <li>Service area maps, so customers know you cover their neighborhood</li>
+              <li>Form notifications sent straight to your inbox or phone</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="trust">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></div>
+            <h2>Trust-building sections</h2>
+            <p>Show people you&rsquo;re the real deal before they ever pick up the phone.</p>
+            <p class="service-for"><strong>Great for:</strong> local services, health and wellness, professional services, and any business where trust closes the sale.</p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>Galleries of past work, with before-and-after photos</li>
+              <li>Customer reviews and testimonials</li>
+              <li>Licenses, certifications, and insurance details</li>
+              <li>FAQs that answer questions before they&rsquo;re asked</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="email-social">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></div>
+            <h2>Email signup &amp; social integration</h2>
+            <p>Keep customers coming back with news, launches, and offers.</p>
+            <p class="service-for"><strong>Great for:</strong> retail, restaurants, and any business with regular news to share.</p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>Mailchimp (or similar) email signup forms</li>
+              <li>Your Instagram feed on your site</li>
+              <li>Links to your social profiles and Google Business Profile</li>
+              <li>Preview images that look good when your pages are shared</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="student-portfolios">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cap"/></svg></div>
+            <h2>Academic portfolios for students</h2>
+            <p>A portfolio shows what you can do in a way a resume can&rsquo;t. We build students a polished site to share with admissions offices, scholarship committees, and employers.</p>
+            <p class="service-for"><strong>Great for:</strong> high school and college students applying to colleges, scholarships, internships, or a first job, and art, design, and engineering students with work to show.</p>
+            <!-- These prices also appear on pricing.html (#student-portfolios): update both. -->
+            <h3 class="list-title mini-prices-title">Price ranges</h3>
+            <dl class="mini-prices">
+              <div><dt>Standard portfolio</dt><dd>$50&ndash;$85</dd></div>
+              <div><dt>Fully responsive portfolio</dt><dd>$100&ndash;$200</dd></div>
+            </dl>
+            <p><a class="link-arrow" href="pricing.html#student-portfolios">Compare the two portfolios<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>A home for your best work: projects, papers, art, code, or research</li>
+              <li>An &ldquo;About me&rdquo; section and your resume as a download</li>
+              <li>Links to LinkedIn, GitHub, Behance, or wherever your work lives</li>
+              <li>One simple link to put on every application</li>
+              <li>Fast, accessible, and easy to update as you add new work</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row" id="care-plans">
+          <div>
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg></div>
+            <h2>Ongoing care plans</h2>
+            <p>Small businesses change fast: new services, new prices, seasonal hours. A care plan keeps your site current and secure without you lifting a finger.</p>
+            <p class="service-for"><strong>Great for:</strong> owners who would rather run their business than their website.</p>
+            <p><a class="link-arrow" href="pricing.html#care-plans">See care plan pricing<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p>
+          </div>
+          <div>
+            <h3 class="list-title">What&rsquo;s included</h3>
+            <ul class="checklist">
+              <li>Content updates and new pages</li>
+              <li>Software, plugin, and security updates</li>
+              <li>Regular backups and uptime monitoring</li>
+              <li>A quick monthly check-in</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Accessible by design -->
+    <section class="section section-dark" id="accessibility" aria-labelledby="a11y-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Included on every site</p>
+          <h2 id="a11y-title">Accessible by design</h2>
+          <p class="lead">Many small business websites get accessibility wrong. Every site we build gets it right from the start, at no extra cost. More people can use your site, and you&rsquo;re on firmer footing as accessibility complaints against business websites keep rising.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-image"/></svg></div>
+            <h3>Alt text that describes</h3>
+            <p>Images are described for what they show, like &ldquo;Student demonstrating a solar-powered rover&rdquo; or &ldquo;Black oversized hoodie, front view,&rdquo; not &ldquo;IMG_4821.&rdquo;</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-keyboard"/></svg></div>
+            <h3>Works by keyboard &amp; screen reader</h3>
+            <p>Quote requests, booking forms, and product options all work without a mouse. Selections are never shown by color alone.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-form"/></svg></div>
+            <h3>Forms that help</h3>
+            <p>Every field is labeled, error messages say how to fix the problem, and autofill support makes contact and checkout quick.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-contrast"/></svg></div>
+            <h3>Readable text on photos</h3>
+            <p>Overlays and careful placement keep text on images at a contrast ratio of at least 4.5:1.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pause"/></svg></div>
+            <h3>Pause controls</h3>
+            <p>Sliders and background videos come with a pause button, or they don&rsquo;t autoplay at all.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></div>
+            <h3>Checked before launch</h3>
+            <p>We test every site with a keyboard, a screen reader, and contrast tools before it goes live.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platforms -->
+    <section class="section" aria-labelledby="platforms-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Platforms</p>
+          <h2 id="platforms-title">The right tool for your business</h2>
+          <p class="lead">We work with the platforms small businesses actually use. Not sure which one fits? We&rsquo;ll recommend one in your free review.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card platform-card">
+            <h3>Shopify</h3>
+            <p class="platform-best">Best for online stores</p>
+            <p>Reliable checkout, inventory, and shipping tools. A strong fit for clothing brands and product sellers.</p>
+          </article>
+          <article class="card platform-card">
+            <h3>Squarespace</h3>
+            <p class="platform-best">Best for simple sites &amp; booking</p>
+            <p>Easy to edit yourself, with built-in scheduling. A strong fit for salons, studios, and local services.</p>
+          </article>
+          <article class="card platform-card">
+            <h3>WordPress</h3>
+            <p class="platform-best">Best for flexibility</p>
+            <p>Room to grow with custom features and lots of content. A strong fit for businesses with many service pages or a blog.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 id="cta-title">Let&rsquo;s figure out what your business needs</h2>
+            <p>Tell us a little about your business and we&rsquo;ll send a free review or homepage mockup with honest recommendations.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light btn-lg" href="contact.html">Get a free mockup</a>
+            <a class="btn btn-outline-light btn-lg" href="pricing.html">See pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+          <span class="brand-name">Garden of Eden <small>Web Studio</small></span>
+        </a>
+        <p class="footer-tagline">Clear, fast, accessible websites for small businesses.</p>
+        <p class="footer-industries">Retail &amp; fashion · Student portfolios · Local services</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">Get in touch</h2>
+        <ul>
+          <li><a href="mailto:ejtyler@gardenofeden-studios.com">ejtyler@gardenofeden-studios.com</a></li>
+          <li><a href="tel:+18038465036">(803) 846-5036</a></li>
+          <li><a href="contact.html">Free mockup or site review</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Follow</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/notlijxh._/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/elijah.kornegay.7/">Facebook</a></li>
+          <li><a href="https://www.linkedin.com/in/elijah-tyler-994306356/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> Garden of Eden Web Studio. All rights reserved.</p>
+      <p><a href="privacy.html">Privacy policy</a> &middot; Accessible by design.</p>
+    </div>
+  </footer>
+</body>
+</html>

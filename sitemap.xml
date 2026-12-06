@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The list of pages you want Google to find. If you add a new page to the site,
+  add a <url> block for it here too. (The 404 page is left out on purpose.)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gardenofeden-studios.com/</loc></url>
+  <url><loc>https://gardenofeden-studios.com/services.html</loc></url>
+  <url><loc>https://gardenofeden-studios.com/work.html</loc></url>
+  <url><loc>https://gardenofeden-studios.com/process.html</loc></url>
+  <url><loc>https://gardenofeden-studios.com/pricing.html</loc></url>
+  <url><loc>https://gardenofeden-studios.com/about.html</loc></url>
+  <url><loc>https://gardenofeden-studios.com/contact.html</loc></url>
+  <url><loc>https://gardenofeden-studios.com/privacy.html</loc></url>
+</urlset>
