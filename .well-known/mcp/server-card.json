@@ -1,0 +1,80 @@
+{
+  "name": "com.gardenofeden-studio/website",
+  "title": "Garden of Eden Web Studio",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for the Garden of Eden Web Studio website. AI agents can list the site's pages and read them as Markdown: services, pricing, process, work, about, contact, and the privacy policy.",
+  "websiteUrl": "https://gardenofeden-studio.com/",
+  "documentationUrl": "https://gardenofeden-studio.com/llms.txt",
+  "iconUrl": "https://gardenofeden-studio.com/images/apple-touch-icon.png",
+  "icons": [
+    { "src": "https://gardenofeden-studio.com/images/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "protocolVersion": "2025-11-25",
+  "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26"],
+  "serverInfo": {
+    "name": "gardenofeden-studio",
+    "title": "Garden of Eden Web Studio",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://gardenofeden-studio.com/mcp"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://gardenofeden-studio.com/mcp" }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "subscribe": false, "listChanged": false }
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "instructions": "Use list_pages to see what the website covers, then get_page to read a page as Markdown. get_contact_info returns the studio's email, phone, and contact page. Everything is read-only and public.",
+  "tools": [
+    {
+      "name": "list_pages",
+      "title": "List website pages",
+      "description": "Lists the pages of the Garden of Eden Web Studio website, each with a one-line summary and the key to pass to get_page.",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "get_page",
+      "title": "Read a website page",
+      "description": "Returns one page of the Garden of Eden Web Studio website as Markdown.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "string",
+            "enum": ["home", "services", "work", "process", "pricing", "about", "contact", "privacy"],
+            "description": "Which page to read."
+          }
+        },
+        "required": ["page"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "get_contact_info",
+      "title": "Get contact details",
+      "description": "Returns the studio's email, phone number, contact page, and social profiles.",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false }
+    }
+  ],
+  "resources": [
+    { "uri": "https://gardenofeden-studio.com/index.md", "name": "home", "title": "Home", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/services.md", "name": "services", "title": "Services", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/work.md", "name": "work", "title": "Work", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/process.md", "name": "process", "title": "Process", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/pricing.md", "name": "pricing", "title": "Pricing", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/about.md", "name": "about", "title": "About", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/contact.md", "name": "contact", "title": "Contact", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/privacy.md", "name": "privacy", "title": "Privacy policy", "mimeType": "text/markdown" }
+  ],
+  "prompts": []
+}

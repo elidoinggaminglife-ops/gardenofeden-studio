@@ -279,6 +279,201 @@
     }
   }
 
+  var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  var canObserve = 'IntersectionObserver' in window;
+
+  /* ---------- Phone layout: hero slider ----------
+     On phones the concept designs in the hero become slides you swipe through
+     (see "Hero slider" in styles.css). This adds dots and a pause button, and
+     moves to the next design every few seconds while the slider is on screen.
+     It stops for good as soon as someone swipes, taps a dot, or pauses it,
+     and never moves on its own for people who turn off animations. */
+  (function () {
+    var strip = document.querySelector('.hero-slides');
+    if (!strip || !phone || !canObserve || !strip.scrollTo) return;
+    var slides = Array.prototype.slice.call(strip.children);
+    if (slides.length < 2) return;
+
+    var PAUSE_ICON = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="2" y="1.5" width="2.6" height="9" rx=".6"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6"/></svg>';
+    var PLAY_ICON = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 1.6v8.8c0 .5.5.8.9.5l6.6-4.4c.4-.2.4-.8 0-1L3.9 1.1c-.4-.3-.9 0-.9.5z"/></svg>';
+    var ui = null, dots = [], pauseBtn = null;
+    var current = 0, playing = false, userStopped = false, inView = false, active = false;
+    var autoScrollUntil = 0, frame = 0;
+
+    function nameOf(slide) {
+      var b = slide.querySelector('.hero-slide-cap b');
+      return b ? b.textContent : '';
+    }
+
+    function setCurrent(i) {
+      current = i;
+      slides.forEach(function (slide, k) { slide.classList.toggle('is-current', k === i); });
+      dots.forEach(function (dot, k) {
+        if (k === i) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+      });
+    }
+
+    function goTo(i) {
+      var slide = slides[i];
+      var left = slide.offsetLeft - (strip.clientWidth - slide.offsetWidth) / 2;
+      autoScrollUntil = Date.now() + 900;
+      strip.scrollTo({ left: left, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+      setCurrent(i);
+    }
+
+    // Which slide is closest to the middle of the strip
+    function nearest() {
+      var middle = strip.scrollLeft + strip.clientWidth / 2;
+      var best = 0, bestDistance = Infinity;
+      slides.forEach(function (slide, k) {
+        var distance = Math.abs(slide.offsetLeft + slide.offsetWidth / 2 - middle);
+        if (distance < bestDistance) { bestDistance = distance; best = k; }
+      });
+      return best;
+    }
+
+    function setPlaying(on) {
+      playing = on;
+      if (!ui) return;
+      ui.classList.toggle('is-playing', on);
+      pauseBtn.hidden = reduceMotion.matches; // nothing to pause when it never moves on its own
+      var paused = userStopped || reduceMotion.matches;
+      pauseBtn.innerHTML = paused ? PLAY_ICON : PAUSE_ICON;
+      pauseBtn.setAttribute('aria-label', paused ? 'Play the slideshow' : 'Pause the slideshow');
+    }
+
+    function update() {
+      setPlaying(active && inView && !userStopped && !reduceMotion.matches && document.visibilityState !== 'hidden');
+    }
+
+    function stop() {
+      autoScrollUntil = 0;
+      if (userStopped) return;
+      userStopped = true;
+      update();
+    }
+
+    function build() {
+      ui = document.createElement('div');
+      ui.className = 'hero-slider-ui';
+      var dotsWrap = document.createElement('div');
+      dotsWrap.className = 'hero-dots';
+      slides.forEach(function (slide, i) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'hero-dot';
+        dot.setAttribute('aria-label', 'Show design ' + (i + 1) + ' of ' + slides.length + ': ' + nameOf(slide));
+        dot.addEventListener('click', function () { stop(); goTo(i); });
+        // The fill animation on the current dot sets the pace: when it ends, move on
+        dot.addEventListener('animationend', function () {
+          if (playing && i === current) goTo((current + 1) % slides.length);
+        });
+        dots.push(dot);
+        dotsWrap.appendChild(dot);
+      });
+      pauseBtn = document.createElement('button');
+      pauseBtn.type = 'button';
+      pauseBtn.className = 'hero-pause';
+      pauseBtn.addEventListener('click', function () {
+        if (playing) { stop(); return; }
+        userStopped = false;
+        update();
+      });
+      ui.appendChild(dotsWrap);
+      ui.appendChild(pauseBtn);
+      strip.parentNode.insertBefore(ui, strip.nextSibling);
+
+      // Someone swiping, scrolling or tabbing into the slides takes over from autoplay
+      ['pointerdown', 'wheel', 'keydown', 'focusin'].forEach(function (type) {
+        strip.addEventListener(type, stop, { passive: true });
+      });
+      strip.addEventListener('scroll', function () {
+        if (frame) return;
+        frame = window.requestAnimationFrame(function () {
+          frame = 0;
+          if (Date.now() < autoScrollUntil) return;
+          var i = nearest();
+          if (i !== current) setCurrent(i);
+        });
+      }, { passive: true });
+
+      new IntersectionObserver(function (entries) {
+        inView = entries[entries.length - 1].isIntersecting;
+        update();
+      }, { threshold: 0.6 }).observe(strip);
+      document.addEventListener('visibilitychange', update);
+      if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', update);
+    }
+
+    function applySlider() {
+      active = phone.matches;
+      if (active && !ui) build();
+      if (active) {
+        strip.setAttribute('role', 'region');
+        strip.setAttribute('aria-roledescription', 'carousel');
+        strip.setAttribute('aria-label', 'Concept designs');
+        strip.tabIndex = 0;
+        slides.forEach(function (slide, i) {
+          slide.setAttribute('role', 'group');
+          slide.setAttribute('aria-roledescription', 'slide');
+          slide.setAttribute('aria-label', (i + 1) + ' of ' + slides.length);
+        });
+        strip.classList.add('is-ready');
+        setCurrent(nearest());
+      } else {
+        ['role', 'aria-roledescription', 'aria-label', 'tabindex'].forEach(function (name) { strip.removeAttribute(name); });
+        slides.forEach(function (slide) {
+          ['role', 'aria-roledescription', 'aria-label'].forEach(function (name) { slide.removeAttribute(name); });
+        });
+        strip.classList.remove('is-ready');
+      }
+      update();
+    }
+
+    applySlider();
+    if (phone.addEventListener) phone.addEventListener('change', applySlider);
+    else if (phone.addListener) phone.addListener(applySlider);
+  })();
+
+  /* ---------- Phone layout: fade in on scroll ----------
+     The boxes, call-to-action band and footer columns below the first screen
+     fade up as they scroll into view. Phones only, and skipped for people who
+     turn off animations. Anything already on screen is left alone. */
+  (function () {
+    if (!phone || !phone.matches || reduceMotion.matches || !canObserve) return;
+    var targets = document.querySelectorAll('.industries li, .acc-head, .acc-root, .cta-band, .footer-grid > *');
+    var observer = new IntersectionObserver(function (entries) {
+      var shown = 0;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        // Boxes that arrive together come in one after another
+        entry.target.style.transitionDelay = (shown++ * 70) + 'ms';
+        entry.target.classList.add('is-in');
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+
+    Array.prototype.forEach.call(targets, function (el) {
+      if (el.closest('.acc-root') && el.classList.contains('acc-head')) return; // its box fades in already
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    // Back on a wider screen, show everything at once
+    var undo = function () {
+      if (phone.matches) return;
+      Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function (el) {
+        el.classList.remove('reveal', 'is-in');
+        el.style.transitionDelay = '';
+        observer.unobserve(el);
+      });
+    };
+    if (phone.addEventListener) phone.addEventListener('change', undo);
+    else if (phone.addListener) phone.addListener(undo);
+  })();
+
   /* ---------- Contact / intake form ---------- */
   var form = document.querySelector('form[data-validate]');
   if (!form) return;

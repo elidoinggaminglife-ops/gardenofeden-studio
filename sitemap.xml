@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  The list of pages you want Google to find. If you add a new page to the site,
-  add a <url> block for it here too. (The 404 page is left out on purpose.)
+  The list of pages you want Google (and AI agents) to find. If you add a new page to the site,
+  add a <url> block for it here too, and update <lastmod> when you change a page.
+  (The 404 page is left out on purpose.)
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gardenofeden-studios.com/</loc></url>
-  <url><loc>https://gardenofeden-studios.com/services</loc></url>
-  <url><loc>https://gardenofeden-studios.com/work</loc></url>
-  <url><loc>https://gardenofeden-studios.com/process</loc></url>
-  <url><loc>https://gardenofeden-studios.com/pricing</loc></url>
-  <url><loc>https://gardenofeden-studios.com/about</loc></url>
-  <url><loc>https://gardenofeden-studios.com/contact</loc></url>
-  <url><loc>https://gardenofeden-studios.com/privacy</loc></url>
+  <url><loc>https://gardenofeden-studio.com/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/services</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/work</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/process</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/pricing</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/about</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/contact</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gardenofeden-studio.com/privacy</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>

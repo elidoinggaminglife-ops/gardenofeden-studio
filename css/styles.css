@@ -357,7 +357,11 @@ a:hover { color: var(--apple-600); }
   text-transform: uppercase;
   color: var(--forest-600);
 }
-.eyebrow::before { content: ""; width: 22px; height: 2px; background: currentColor; }
+.eyebrow::before,
+.eyebrow::after { content: ""; width: 22px; height: 2px; background: currentColor; }
+/* The dash after the text only shows on centered subtitles (and on phones, where all are centered) */
+.eyebrow::after { display: none; }
+.section-head.center .eyebrow::after { display: block; }
 .section-dark .eyebrow, .cta-band .eyebrow { color: var(--gold-400); }
 
 .lead {
@@ -576,6 +580,15 @@ a:hover { color: var(--apple-600); }
   color: var(--forest-800);
 }
 .hero-chip::before { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: var(--leaf-500); }
+
+/* Hero slider: on computers the slide wrappers don't change the layout above,
+   and the captions, third design and controls stay hidden. On phones the
+   designs become slides (see "Phone extras" at the end of this file). */
+.hero-slides,
+.hero-slide { display: contents; }
+.hero-slide-cap,
+.hero-slide-extra,
+.hero-slider-ui { display: none; }
 
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; }
@@ -1223,23 +1236,29 @@ a:hover { color: var(--apple-600); }
   align-items: start;
 }
 .story p { font-size: 1.1rem; }
+/* Photo on the left, name and role beside it; the bio runs full width below */
 .founder {
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 1.25rem 1.5rem;
-  align-items: start;
+  gap: 1rem 1.25rem;
+  align-items: center;
+  margin-bottom: 1.1rem;
 }
 .founder-photo {
   display: block;
-  width: 128px;
-  height: 128px;
+  width: 136px;
+  height: 136px;
   border-radius: 50%;
   object-fit: cover;
   background: var(--forest-800);
-  box-shadow: 0 0 0 3px var(--white), 0 0 0 4px var(--line);
+  box-shadow: 0 0 0 3px var(--white), 0 0 0 5px var(--forest-600);
 }
-.founder-role { margin: -.25rem 0 .9rem; font-weight: 650; color: var(--forest-600); }
-@media (max-width: 520px) { .founder { grid-template-columns: 1fr; } }
+.founder h2 { font-size: 1.45rem; margin-bottom: .35rem; }
+.founder-role { margin: 0; font-weight: 650; color: var(--forest-600); }
+@media (max-width: 520px) {
+  .founder-photo { width: 104px; height: 104px; }
+  .founder h2 { font-size: 1.2rem; }
+}
 
 /* ---------- Privacy page ---------- */
 .prose { max-width: 46rem; }
@@ -2256,4 +2275,141 @@ a:hover { color: var(--apple-600); }
   .acc-on .timeline { gap: 0; }
   .acc-on .timeline > li { padding-top: 0; }
   .acc-on .timeline > li::before { display: none; }
+}
+
+/* ==========================================================================
+   Phone extras (640px wide and narrower)
+   Subtitles with a dash on both sides, the hero slider, a small "press" on
+   buttons, and sections that fade in as they scroll into view.
+   ========================================================================== */
+@media (max-width: 640px) {
+  /* Every subtitle is centered on phones, so give it a dash on both sides */
+  .eyebrow::after { display: block; }
+  .industries-label { display: inline-flex; align-items: center; gap: .6rem; }
+  .industries-label::before,
+  .industries-label::after { content: ""; width: 22px; height: 2px; background: currentColor; }
+
+  /* ---------- Hero slider ----------
+     The concept designs sit side by side; swipe to move between them.
+     main.js adds the dots and the pause button, and slides them along on
+     their own until someone swipes. Without it, swiping still works. */
+  .hero-grid { grid-template-columns: minmax(0, 1fr); } /* the slides scroll inside; the column stays screen-wide */
+  .hero-visual {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    max-width: none;
+    margin: 0 -1rem;
+    padding: 0;
+  }
+  .hero-chip { order: -1; position: static; align-self: center; }
+  /* Each slide is 76% of the screen, centered, so the ones beside it peek in */
+  .hero-slides {
+    position: relative;
+    display: flex;
+    gap: .75rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    padding: 1rem 12vw 1.5rem;
+    scrollbar-width: none;
+  }
+  .hero-slides::-webkit-scrollbar { display: none; }
+  .hero-slides:focus-visible { outline-offset: -3px; border-radius: var(--radius-sm); }
+  .hero-slide,
+  .hero-slide-extra {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    justify-items: center;
+    align-items: center;
+    gap: .9rem;
+    flex: 0 0 76vw;
+    padding: 1rem .85rem .9rem;
+    background: rgba(255, 255, 255, .75);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow-sm);
+    scroll-snap-align: center;
+    transition: transform .45s ease, opacity .45s ease;
+  }
+  .hero-slide .browser { width: 100%; box-shadow: 0 16px 30px -18px rgba(15, 32, 24, .45), 0 0 0 1px rgba(15, 32, 24, .08); }
+  .hero-slide .hero-phone { position: static; width: 112px; box-shadow: 0 16px 26px -16px rgba(15, 32, 24, .55); }
+  .hero-slide-cap {
+    display: block;
+    margin: 0;
+    font-size: .85rem;
+    line-height: 1.4;
+    text-align: center;
+    color: var(--ink-muted);
+  }
+  .hero-slide-cap b {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--forest-800);
+  }
+  /* The slides beside the one in view sit slightly back */
+  .hero-slides.is-ready .hero-slide:not(.is-current) { transform: scale(.9); opacity: .55; }
+
+  .hero-slider-ui {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+    margin-top: -.5rem;
+  }
+  .hero-dots { display: flex; }
+  .hero-dot {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .hero-dot::before,
+  .hero-dot::after {
+    content: "";
+    grid-area: 1 / 1;
+    height: 8px;
+    border-radius: 999px;
+  }
+  .hero-dot::before { width: 8px; background: #cbbfa6; transition: width .3s ease, background-color .3s ease; }
+  .hero-dot::after { width: 24px; background: var(--forest-600); opacity: 0; transform: scaleX(0); transform-origin: left center; }
+  .hero-dot[aria-current="true"]::before { width: 24px; background: var(--forest-600); }
+  /* While it plays, the current dot fills up until the next slide */
+  .hero-slider-ui.is-playing .hero-dot[aria-current="true"]::before { background: var(--leaf-200); }
+  .hero-slider-ui.is-playing .hero-dot[aria-current="true"]::after { opacity: 1; animation: hero-dot-fill 4s linear forwards; }
+  @keyframes hero-dot-fill { to { transform: scaleX(1); } }
+  .hero-pause {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--forest-800);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .hero-pause[hidden] { display: none; }
+  .hero-pause svg { width: 12px; height: 12px; fill: currentColor; }
+
+  /* ---------- A small "press" when you tap ---------- */
+  .btn:active,
+  .acc-toggle:active,
+  .hero-pause:active { transform: scale(.97); }
+  .acc-toggle { transition: background-color .15s ease, box-shadow .15s ease, transform .15s ease; }
+
+  /* ---------- Fade in on scroll ----------
+     main.js adds .reveal to boxes below the first screen, then .is-in as each
+     one scrolls into view. Skipped for people who turn off animations. */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s ease; }
+  .reveal.is-in { opacity: 1; transform: none; }
 }

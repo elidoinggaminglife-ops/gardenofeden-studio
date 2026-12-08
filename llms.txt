@@ -1,0 +1,31 @@
+# Garden of Eden Web Studio
+
+> A small web design studio that designs, builds, and maintains clear, fast, accessible websites for retail and fashion brands, local service businesses, and students who need a portfolio. It builds custom sites and online stores and booking sites on Shopify, Squarespace, and WordPress, and offers monthly care plans. Every project gets a fixed written quote, and most sites launch in 3 to 6 weeks.
+
+- Location: based in South Carolina, USA, and takes on clients anywhere
+- Website: https://gardenofeden-studio.com/
+- Email: ejtyler@gardenofeden-studios.com
+- Phone: +1 (803) 846-5036
+- Free offer: a homepage mockup or a review of an existing site, requested at https://gardenofeden-studio.com/contact (replies within two business days)
+
+Every page below is also available as Markdown. Request the normal page address with the header `Accept: text/markdown`, or use the `.md` links listed here.
+
+## Pages
+
+- [Home](https://gardenofeden-studio.com/index.md): what the studio does, who it serves, featured work, and the five-step process
+- [Services](https://gardenofeden-studio.com/services.md): website design and build, online stores and booking, service pages, lead generation, trust-building sections, email and social, student portfolios, and care plans
+- [Pricing](https://gardenofeden-studio.com/pricing.md): package starting prices, student portfolio prices, care plans, add-ons, and the pricing FAQ
+- [Process](https://gardenofeden-studio.com/process.md): five steps from first chat to launch, with a week-by-week timeline and what the client provides
+- [Work](https://gardenofeden-studio.com/work.md): three client websites and three concept projects, with what was built and why
+- [About](https://gardenofeden-studio.com/about.md): the studio's story, its founder, its values, and who it works with
+- [Contact](https://gardenofeden-studio.com/contact.md): how to request a free mockup or site review by form, email, or phone
+
+## For AI agents
+
+- [MCP server card](https://gardenofeden-studio.com/.well-known/mcp/server-card.json): a read-only MCP server at https://gardenofeden-studio.com/mcp that lists and returns these pages as Markdown
+- [Sitemap](https://gardenofeden-studio.com/sitemap.xml): every page meant for search engines and agents
+- Usage: see https://gardenofeden-studio.com/robots.txt (search and AI answers are welcome; please don't use the content for AI training)
+
+## Optional
+
+- [Privacy policy](https://gardenofeden-studio.com/privacy.md): what the contact form collects and how it is used

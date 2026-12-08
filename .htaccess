@@ -4,7 +4,22 @@
 # Show our own error page instead of the host's.
 ErrorDocument 404 /404.html
 
+# File types for the AI-agent files: Markdown copies of each page, llms.txt, and the MCP server card.
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
+AddType "application/json; charset=utf-8" .json
+
 RewriteEngine On
+
+# AI agents: the MCP server lives at /mcp (see mcp.php and /.well-known/mcp/server-card.json).
+RewriteRule ^mcp/?$ mcp.php [L]
+
+# AI agents: when a request asks for Markdown (Accept: text/markdown), serve the page's .md copy.
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^$ index.md [L]
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{REQUEST_FILENAME}.md -f
+RewriteRule ^(.+?)/?$ $1.md [L]
 
 # Old addresses: send /index.html to /, and /about.html to /about.
 RewriteCond %{THE_REQUEST} \s/+index(\.html)?[\s?] [NC]
@@ -16,3 +31,77 @@ RewriteRule ^ /%1 [R=301,L]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(.+)$ $1.html [L]
+
+<IfModule mod_headers.c>
+  # Tell agents where the AI-friendly versions are (RFC 8288 Link headers):
+  # every page points to llms.txt and to its own Markdown copy.
+  # (Single quotes on purpose: LiteSpeed would keep the backslashes of \" in the header.)
+  <Files "index.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "services.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </services.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "work.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </work.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "process.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </process.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "pricing.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </pricing.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "about.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </about.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "contact.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </contact.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+  <Files "privacy.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </privacy.md>; rel="alternate"; type="text/markdown"'
+  </Files>
+
+  # Each Markdown copy names its web page as the original, so search engines don't list both.
+  <Files "index.md">
+    Header set Link '<https://gardenofeden-studio.com/>; rel="canonical"'
+  </Files>
+  <Files "services.md">
+    Header set Link '<https://gardenofeden-studio.com/services>; rel="canonical"'
+  </Files>
+  <Files "work.md">
+    Header set Link '<https://gardenofeden-studio.com/work>; rel="canonical"'
+  </Files>
+  <Files "process.md">
+    Header set Link '<https://gardenofeden-studio.com/process>; rel="canonical"'
+  </Files>
+  <Files "pricing.md">
+    Header set Link '<https://gardenofeden-studio.com/pricing>; rel="canonical"'
+  </Files>
+  <Files "about.md">
+    Header set Link '<https://gardenofeden-studio.com/about>; rel="canonical"'
+  </Files>
+  <Files "contact.md">
+    Header set Link '<https://gardenofeden-studio.com/contact>; rel="canonical"'
+  </Files>
+  <Files "privacy.md">
+    Header set Link '<https://gardenofeden-studio.com/privacy>; rel="canonical"'
+  </Files>
+
+  # The same address can return HTML or Markdown, so caches must keep the two apart.
+  <FilesMatch "\.(html|md)$">
+    Header merge Vary "Accept"
+  </FilesMatch>
+  <FilesMatch "\.md$">
+    Header set Cache-Control "private, max-age=300"
+  </FilesMatch>
+
+  # The MCP server card and llms.txt may be read by any website or tool.
+  <FilesMatch "^(server-card\.json|llms\.txt)$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET"
+    Header set Access-Control-Allow-Headers "Content-Type"
+  </FilesMatch>
+  <Files "server-card.json">
+    Header set Cache-Control "public, max-age=3600"
+  </Files>
+</IfModule>

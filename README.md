@@ -18,6 +18,10 @@ A static website (plain HTML, CSS, and a little JavaScript): 7 main pages plus a
 
 Shared files: `css/styles.css`, `js/main.js`, `images/favicon.svg`, `images/apple-touch-icon.png` (iPhone home-screen icon), `images/og-image.png` (the picture shown when someone shares a link to the site), `sitemap.xml` (the list of pages for Google; add any new page to it), `robots.txt` (tells search engines they can visit the site and where the sitemap is).
 
+When you change `css/styles.css` or `js/main.js`, raise the number after `?v=` in its link on every page (for example from `css/styles.css?v=4` to `css/styles.css?v=5`). Browsers keep these files for up to a week, so without a new number, returning visitors still get the old version.
+
+On phones (640px wide and narrower) the site has its own layout: sections fold into tappable boxes, card rows scroll sideways, the homepage's concept designs become a slider with dots and a pause button, and boxes fade in as you scroll. It's all in the "Phone layout" and "Phone extras" parts of `css/styles.css` and `js/main.js`.
+
 ## Preview it
 
 Double-click `index.html` to open it in your browser. Or, in VS Code, install the **Live Server** extension, right-click `index.html`, and choose **Open with Live Server**.
@@ -29,7 +33,7 @@ Search the project for `REPLACE` to find each spot.
 - [x] **Email** and **phone**: done. Send a test email to make sure the inbox works.
 - [ ] **Contact form**: connect Formspree (see below). Until then, nobody's request reaches you.
 - [x] **Social links**: Instagram, Facebook, and LinkedIn
-- [x] **Founder card** on `about.html`. Optional: swap the "E" monogram for a photo.
+- [x] **Founder card** on `about.html`, with your photo (`images/elijah.jpg`)
 - [x] **Share image**: each page's `og:image` tag points to `https://gardenofeden-studios.com/images/og-image.png`. If the domain ever changes, update that address on every page.
 - [ ] **Client sites** on `work.html`: add each site's live address (the commented-out "Visit the live site" links), and results or quotes once clients give them
 - [ ] **Privacy policy**: read `privacy.html` and make sure it matches how you handle people's information
@@ -56,7 +60,7 @@ Until you do, submitting the form shows a friendly message asking people to emai
 
 ## Images
 
-The concept mockups are built in HTML/CSS, so the site currently loads no photos at all. When you add images:
+The concept mockups are built in HTML/CSS, so the only photo on the site is the founder photo on `about.html` (`images/elijah.jpg`, 384×384, shown as a 136px circle). To swap it, crop the new photo to a square with your face in the middle, save it over `images/elijah.jpg`, and update the `alt` text. When you add images:
 
 - Export as `.webp` (or compressed `.jpg`), around 1200–1600px wide at most.
 - Always write alt text that describes what's shown ("Student demonstrating a solar-powered rover"), never a file name.
