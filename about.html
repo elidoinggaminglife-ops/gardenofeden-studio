@@ -13,7 +13,8 @@
   <meta property="og:title" content="About | Garden of Eden Web Studio">
   <meta property="og:description" content="Garden of Eden Web Studio is a small studio for small businesses, building websites that are planned, planted, and tended to grow with your business.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://gardenofeden-studios.com/images/og-image.png">
+  <meta property="og:url" content="https://gardenofeden-studio.com/about">
+  <meta property="og:image" content="https://gardenofeden-studio.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Garden of Eden Web Studio: clear, fast, accessible websites for small businesses">
@@ -21,6 +22,66 @@
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/main.js" defer></script>
+  <!-- For search engines and AI agents: this page's official address, a Markdown copy, and a description of the studio and founder -->
+  <link rel="canonical" href="https://gardenofeden-studio.com/about">
+  <link rel="alternate" type="text/markdown" href="/about.md" title="This page as Markdown">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://gardenofeden-studio.com/about#webpage",
+        "url": "https://gardenofeden-studio.com/about",
+        "name": "About | Garden of Eden Web Studio",
+        "description": "Garden of Eden Web Studio is a small studio for small businesses, building websites that are planned, planted, and tended to grow with your business.",
+        "isPartOf": { "@id": "https://gardenofeden-studio.com/#website" },
+        "about": { "@id": "https://gardenofeden-studio.com/#organization" },
+        "breadcrumb": { "@id": "https://gardenofeden-studio.com/about#breadcrumb" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://gardenofeden-studio.com/about#founder",
+        "name": "Elijah Kornegay-Tyler",
+        "jobTitle": "Founder & web designer",
+        "description": "Founder and lead web designer at Garden of Eden Web Studio, with a background in both graphic design and web development.",
+        "url": "https://gardenofeden-studio.com/about",
+        "worksFor": { "@id": "https://gardenofeden-studio.com/#organization" },
+        "sameAs": [
+          "https://www.linkedin.com/in/elijah-tyler-994306356/",
+          "https://www.facebook.com/elijah.kornegay.7/"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://gardenofeden-studio.com/about#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gardenofeden-studio.com/" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://gardenofeden-studio.com/about" }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://gardenofeden-studio.com/#organization",
+        "name": "Garden of Eden Web Studio",
+        "url": "https://gardenofeden-studio.com/",
+        "logo": "https://gardenofeden-studio.com/images/apple-touch-icon.png",
+        "description": "A small studio for small businesses, building websites that are planned, planted, and tended to grow with your business.",
+        "email": "ejtyler@gardenofeden-studios.com",
+        "telephone": "+1-803-846-5036",
+        "address": { "@type": "PostalAddress", "addressRegion": "SC", "addressCountry": "US" },
+        "areaServed": "Worldwide",
+        "founder": { "@id": "https://gardenofeden-studio.com/about#founder" },
+        "sameAs": [
+          "https://www.instagram.com/notlijxh._/",
+          "https://www.facebook.com/elijah.kornegay.7/",
+          "https://www.linkedin.com/in/elijah-tyler-994306356/"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <svg class="visually-hidden" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -91,11 +152,10 @@
           <p>That&rsquo;s also why we work with small businesses and students. A clothing brand, a neighborhood groomer, a senior applying to college: each one is built by someone who cares about the details, and they deserve a website that shows it.</p>
         </div>
 
-        <!-- Optional: swap the "E" monogram for a photo of you. A real face builds trust. -->
         <aside class="card" aria-labelledby="founder-title">
           <p class="eyebrow">Meet the founder</p>
           <div class="founder">
-            <div class="monogram" aria-hidden="true">E</div>
+            <img class="founder-photo" src="images/elijah.webp" width="384" height="384" loading="lazy" decoding="async" alt="Elijah Kornegay-Tyler, seen from above on a city stairwell, in black and white">
             <div>
               <h2 id="founder-title" style="font-size: 1.6rem;">Elijah Kornegay-Tyler</h2>
               <p class="founder-role">Founder &amp; web designer</p>
