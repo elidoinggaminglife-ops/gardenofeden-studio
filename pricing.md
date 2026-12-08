@@ -24,7 +24,7 @@ For new businesses and service providers who need a professional presence, fast.
 
 Starting at
 
-$100
+$120
 
 - Up to 5 pages
 - Custom, mobile-first design
@@ -44,7 +44,7 @@ For established businesses that want more calls, quote requests, and bookings.
 
 Starting at
 
-$200
+$250
 
 Everything in Starter, plus:
 
@@ -63,7 +63,7 @@ For businesses that sell products or take appointments online.
 
 Starting at
 
-$300
+$400
 
 Everything in Growth, plus:
 
@@ -90,7 +90,7 @@ A clean, one-page portfolio that’s quick to launch.
 
 Price range
 
-$50–$85
+$75–$85
 
 - One page: about you, your work, and how to reach you
 - Your resume as a download

@@ -60,6 +60,9 @@ RewriteRule ^(.+)$ $1.html [L]
   <Files "privacy.html">
     Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </privacy.md>; rel="alternate"; type="text/markdown"'
   </Files>
+  <Files "faq.html">
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </faq.md>; rel="alternate"; type="text/markdown"'
+  </Files>
 
   # Each Markdown copy names its web page as the original, so search engines don't list both.
   <Files "index.md">
@@ -85,6 +88,9 @@ RewriteRule ^(.+)$ $1.html [L]
   </Files>
   <Files "privacy.md">
     Header set Link '<https://gardenofeden-studio.com/privacy>; rel="canonical"'
+  </Files>
+  <Files "faq.md">
+    Header set Link '<https://gardenofeden-studio.com/faq>; rel="canonical"'
   </Files>
 
   # The same address can return HTML or Markdown, so caches must keep the two apart.

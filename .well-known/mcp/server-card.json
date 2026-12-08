@@ -2,7 +2,7 @@
   "name": "com.gardenofeden-studio/website",
   "title": "Garden of Eden Web Studio",
   "version": "1.0.0",
-  "description": "Read-only MCP server for the Garden of Eden Web Studio website. AI agents can list the site's pages and read them as Markdown: services, pricing, process, work, about, contact, and the privacy policy.",
+  "description": "Read-only MCP server for the Garden of Eden Web Studio website. AI agents can list the site's pages and read them as Markdown: services, pricing, FAQ, process, work, about, contact, and the privacy policy.",
   "websiteUrl": "https://gardenofeden-studio.com/",
   "documentationUrl": "https://gardenofeden-studio.com/llms.txt",
   "iconUrl": "https://gardenofeden-studio.com/images/apple-touch-icon.png",
@@ -49,7 +49,7 @@
         "properties": {
           "page": {
             "type": "string",
-            "enum": ["home", "services", "work", "process", "pricing", "about", "contact", "privacy"],
+            "enum": ["home", "services", "work", "process", "pricing", "faq", "about", "contact", "privacy"],
             "description": "Which page to read."
           }
         },
@@ -72,6 +72,7 @@
     { "uri": "https://gardenofeden-studio.com/work.md", "name": "work", "title": "Work", "mimeType": "text/markdown" },
     { "uri": "https://gardenofeden-studio.com/process.md", "name": "process", "title": "Process", "mimeType": "text/markdown" },
     { "uri": "https://gardenofeden-studio.com/pricing.md", "name": "pricing", "title": "Pricing", "mimeType": "text/markdown" },
+    { "uri": "https://gardenofeden-studio.com/faq.md", "name": "faq", "title": "FAQ", "mimeType": "text/markdown" },
     { "uri": "https://gardenofeden-studio.com/about.md", "name": "about", "title": "About", "mimeType": "text/markdown" },
     { "uri": "https://gardenofeden-studio.com/contact.md", "name": "contact", "title": "Contact", "mimeType": "text/markdown" },
     { "uri": "https://gardenofeden-studio.com/privacy.md", "name": "privacy", "title": "Privacy policy", "mimeType": "text/markdown" }

@@ -31,6 +31,7 @@ $PAGES = array(
     'work'     => array('file' => 'work.md',     'url' => SITE . '/work',     'title' => 'Work',           'description' => 'Three client websites and three concept projects, with what was built and why.'),
     'process'  => array('file' => 'process.md',  'url' => SITE . '/process',  'title' => 'Process',        'description' => 'Five steps from first chat to launch, usually in 3 to 6 weeks.'),
     'pricing'  => array('file' => 'pricing.md',  'url' => SITE . '/pricing',  'title' => 'Pricing',        'description' => 'Package starting prices, student portfolio prices, care plans, add-ons, and the pricing FAQ.'),
+    'faq'      => array('file' => 'faq.md',      'url' => SITE . '/faq',      'title' => 'FAQ',            'description' => 'Answers to common questions: getting started, the process, pricing and payments, features, care plans, and student portfolios.'),
     'about'    => array('file' => 'about.md',    'url' => SITE . '/about',    'title' => 'About',          'description' => 'The studio story, the founder, values, and who the studio works with.'),
     'contact'  => array('file' => 'contact.md',  'url' => SITE . '/contact',  'title' => 'Contact',        'description' => 'How to request a free homepage mockup or site review, by form, email, or phone.'),
     'privacy'  => array('file' => 'privacy.md',  'url' => SITE . '/privacy',  'title' => 'Privacy policy', 'description' => 'What the contact form collects and how it is used.'),

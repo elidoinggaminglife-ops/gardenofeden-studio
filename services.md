@@ -107,7 +107,7 @@ A portfolio shows what you can do in a way a resume can’t. We build students a
 
 **Standard portfolio**
 
-$50–$85
+$75–$85
 
 **Fully responsive portfolio**
 

@@ -102,7 +102,8 @@
 
     // 1. Whole page sections with a visible title
     Array.prototype.forEach.call(main.querySelectorAll(':scope > section[aria-labelledby]'), function (section) {
-      if (section.matches('.hero, .page-header, .section-tight, .industries')) return;
+      // data-fold="off": the section has its own open/close boxes already (FAQ page)
+      if (section.matches('.hero, .page-header, .section-tight, .industries, [data-fold="off"]')) return;
       var heading = document.getElementById(section.getAttribute('aria-labelledby'));
       var container = section.querySelector(':scope > .container');
       if (!heading || heading.tagName !== 'H2' || !container) return;
@@ -277,6 +278,20 @@
         if (link && link.pathname === window.location.pathname && link.hash) openForHash(link.hash);
       });
     }
+  }
+
+  // A link to one question (e.g. faq#q-cost) opens that question's answer
+  function openQuestionForHash() {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    var target;
+    try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return; }
+    var details = target && target.closest ? target.closest('details') : null;
+    if (details) details.open = true;
+  }
+  if (document.querySelector('details[id]')) {
+    openQuestionForHash();
+    window.addEventListener('hashchange', openQuestionForHash);
   }
 
   var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };

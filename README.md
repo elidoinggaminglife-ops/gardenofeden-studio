@@ -1,6 +1,6 @@
 # Garden of Eden Web Studio: website
 
-A static website (plain HTML, CSS, and a little JavaScript): 7 main pages plus a privacy policy and a 404 page. No build tools, frameworks, or external fonts, so it's fast and can be hosted almost anywhere.
+A static website (plain HTML, CSS, and a little JavaScript): 8 main pages (including an FAQ) plus a privacy policy and a 404 page. No build tools, frameworks, or external fonts, so it's fast and can be hosted almost anywhere.
 
 ## Pages
 
@@ -11,6 +11,7 @@ A static website (plain HTML, CSS, and a little JavaScript): 7 main pages plus a
 | `work.html` | Work | 3 client projects (The BlackList Network, Chasser Le Papier, Upsrd Photography), then 3 concept case studies + a hidden case study template |
 | `process.html` | Process | 5 steps from discovery to launch, what you need from the client |
 | `pricing.html` | Pricing | 3 business packages, 2 student portfolio options, 2 care plans, add-ons, FAQ |
+| `faq.html` | FAQ | 34 common questions in 6 topics, each in a box that opens and closes. If you change an answer, change it in three places: its question box in `faq.html`, the FAQPage list in that page's `<head>`, and `faq.md`. |
 | `about.html` | About | Studio story, founder card, values, who you work with |
 | `contact.html` | Contact | Intake form (free mockup / site review), email, phone, socials |
 | `privacy.html` | Privacy policy | What the contact form collects and how it's used (linked in every footer) |
@@ -37,7 +38,7 @@ Search the project for `REPLACE` to find each spot.
 - [x] **Share image**: each page's `og:image` tag points to `https://gardenofeden-studios.com/images/og-image.png`. If the domain ever changes, update that address on every page.
 - [ ] **Client sites** on `work.html`: add each site's live address (the commented-out "Visit the live site" links), and results or quotes once clients give them
 - [ ] **Privacy policy**: read `privacy.html` and make sure it matches how you handle people's information
-- [ ] **Prices** on `pricing.html`: adjust to your market. Starting prices also appear in the "Prices at a glance" box at the top of `pricing.html`, and student portfolio prices on `services.html`, so change them together.
+- [ ] **Prices** on `pricing.html`: adjust to your market. Starting prices also appear in the "Prices at a glance" box at the top of `pricing.html`, student portfolio prices on `services.html`, and prices in the answers on `faq.html` (and the `.md` copies of those pages), so change them together.
 - [ ] **Platforms**: the site says you work with Shopify, Squarespace, and WordPress. Remove any you don't use.
 - [ ] **Promises**: check you're happy committing to a reply "within two business days", fixed quotes, two revision rounds, and 3 to 6 week timelines
 

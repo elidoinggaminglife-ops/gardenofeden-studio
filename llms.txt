@@ -15,6 +15,7 @@ Every page below is also available as Markdown. Request the normal page address 
 - [Home](https://gardenofeden-studio.com/index.md): what the studio does, who it serves, featured work, and the five-step process
 - [Services](https://gardenofeden-studio.com/services.md): website design and build, online stores and booking, service pages, lead generation, trust-building sections, email and social, student portfolios, and care plans
 - [Pricing](https://gardenofeden-studio.com/pricing.md): package starting prices, student portfolio prices, care plans, add-ons, and the pricing FAQ
+- [FAQ](https://gardenofeden-studio.com/faq.md): answers to common questions about getting started, the process, pricing and payments, features, ownership and care plans, and student portfolios
 - [Process](https://gardenofeden-studio.com/process.md): five steps from first chat to launch, with a week-by-week timeline and what the client provides
 - [Work](https://gardenofeden-studio.com/work.md): three client websites and three concept projects, with what was built and why
 - [About](https://gardenofeden-studio.com/about.md): the studio's story, its founder, its values, and who it works with
