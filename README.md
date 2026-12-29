@@ -17,7 +17,7 @@ A static website (plain HTML, CSS, and a little JavaScript): 8 main pages (inclu
 | `privacy.html` | Privacy policy | What the contact form collects and how it's used (linked in every footer) |
 | `404.html` | Page not found | Shown by your host for broken links. Its links start with `/`, so it only looks right once the site is hosted. |
 
-Shared files: `css/styles.css`, `js/main.js`, `images/favicon.svg`, `images/apple-touch-icon.png` (iPhone home-screen icon), `images/og-image.png` (the picture shown when someone shares a link to the site), `sitemap.xml` (the list of pages for Google; add any new page to it), `robots.txt` (tells search engines they can visit the site and where the sitemap is).
+Shared files: `css/styles.css`, `js/main.js`, `favicon.ico` and `images/favicon-192.png` (the red apple in browser tabs and Google results; Google does not accept SVG icons, so `images/favicon.svg` is only the drawing they are made from), `images/apple-touch-icon.png` (iPhone home-screen icon), `images/og-image.png` (the picture shown when someone shares a link to the site), `sitemap.xml` (the list of pages for Google; add any new page to it), `robots.txt` (tells search engines they can visit the site and where the sitemap is).
 
 The pricing page also has its own `css/pricing.css` and `js/pricing.js`, a small demo typeface in `fonts/`, and pictures and a short film in `images/pricing/`. The orchard in the demo (Juniper Hill) is made up. The film only downloads when someone presses play.
 
