@@ -1254,8 +1254,8 @@ a:hover { color: var(--apple-600); }
 .contact-aside h2 { font-size: 1.35rem; }
 .contact-methods { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
 .contact-methods li { display: flex; align-items: center; gap: .85rem; }
-.contact-methods .icon-badge { width: 44px; height: 44px; margin: 0; }
-.contact-methods span { display: block; font-size: .85rem; color: var(--ink-muted); }
+.contact-methods .icon-badge { flex: none; width: 44px; height: 44px; margin: 0; }
+.contact-methods span:not(.icon-badge) { display: block; font-size: .85rem; color: var(--ink-muted); }
 .contact-methods a { font-weight: 650; }
 .next-steps { margin: 0; padding-left: 1.3rem; display: grid; gap: .7rem; }
 .next-steps li::marker { font-weight: 700; color: var(--forest-600); }
