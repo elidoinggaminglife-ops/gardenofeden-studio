@@ -78,7 +78,6 @@ The terms that come with your $100 a month.
 - **You own your domain:** It belongs to you, and keeping it active is part of what your monthly fee pays for.
 - **The rest of your fee:** It covers your hosting and any small edits we make for you.
 - **If you miss a payment:** Your domain stays protected for 30 days, so you have time to catch up.
-- **Late fee:** A missed payment adds a $25 late fee.
 
 ## Student portfolios
 
@@ -155,7 +154,7 @@ Typically half of the deployment fee up front to reserve your spot, and half at 
 
 **What happens if I miss a monthly payment?**
 
-Your domain stays protected for 30 days, so you have time to catch up. A $25 late fee applies.
+Your domain stays protected for 30 days, so you have time to catch up.
 
 **How long does it take?**
 
