@@ -111,7 +111,7 @@ Yes. Every Tier 1 and Tier 2 website comes with monthly upkeep at $100 a month, 
 
 ### What happens if I miss a monthly payment?
 
-Your domain stays protected for 40 days, so you have time to catch up. A late fee of $15 to $25 applies. [Read the client agreement](https://gardenofeden-studio.com/pricing#client-agreement).
+Your domain stays protected for 30 days, so you have time to catch up. A $25 late fee applies. [Read the client agreement](https://gardenofeden-studio.com/pricing#client-agreement).
 
 ### Is a mobile-friendly, accessible design extra?
 
