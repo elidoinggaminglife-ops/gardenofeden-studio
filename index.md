@@ -1,8 +1,8 @@
 # Plant your presence. Watch it grow
 
-> Garden of Eden Web Studio designs clear, fast, accessible websites for retail and fashion brands, local service businesses, and students who need a portfolio.
+> Garden of Eden Web Studio is a South Carolina web design studio making clear, fast, accessible websites for local businesses, fashion brands, and students.
 
-Web design for businesses
+South Carolina web design
 
 We design, build, and tend your website so you can focus on what you do best.
 

@@ -1,10 +1,10 @@
 # A small studio for businesses.
 
-> Garden of Eden Web Studio is a small studio for small businesses, building websites that are planned, planted, and tended to grow with your business.
+> Garden of Eden Web Studio is a small South Carolina web design studio, building websites that are planned, planted, and tended to grow with your business.
 
 About
 
-We help business owners get a website they’re proud to share, without the agency price tag or the tech headaches.
+We help business owners in South Carolina and beyond get a website they’re proud to share, without the agency price tag or the tech headaches.
 
 Our story
 

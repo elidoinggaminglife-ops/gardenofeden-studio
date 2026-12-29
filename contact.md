@@ -1,6 +1,6 @@
 # Let’s grow something good.
 
-> Request a free homepage mockup or website review from Garden of Eden Web Studio. Tell us about your business and we'll reply within two business days.
+> Request a free homepage mockup or website review from Garden of Eden, a web design studio in South Carolina. We reply within two business days.
 
 Contact
 
@@ -12,6 +12,7 @@ To request a free homepage mockup or site review, fill in the form at https://ga
 
 - Email [ejtyler@gardenofeden-studios.com](mailto:ejtyler@gardenofeden-studios.com)
 - Phone [(803) 846-5036](tel:+18038465036)
+- Location: South Carolina, working with clients anywhere
 
 ## What happens next
 

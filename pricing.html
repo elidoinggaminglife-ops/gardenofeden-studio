@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pricing | Garden of Eden Web Studio</title>
+  <title>Small Business Website Pricing | Garden of Eden</title>
   <meta name="description" content="Two website tiers with one deployment fee and $100 a month for upkeep. Tier 1 is $650, Tier 2 starts at $1,500, and student portfolios start at $75.">
   <meta name="theme-color" content="#1c3a2c">
   <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <!-- Link previews (what shows when someone shares a link to this page) -->
   <meta property="og:site_name" content="Garden of Eden Web Studio">
-  <meta property="og:title" content="Pricing | Garden of Eden Web Studio">
+  <meta property="og:title" content="Small Business Website Pricing | Garden of Eden">
   <meta property="og:description" content="Two website tiers with one deployment fee and $100 a month for upkeep. Tier 1 is $650, Tier 2 starts at $1,500, and student portfolios start at $75.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gardenofeden-studio.com/pricing">
@@ -36,7 +36,7 @@
         "@type": "FAQPage",
         "@id": "https://gardenofeden-studio.com/pricing#webpage",
         "url": "https://gardenofeden-studio.com/pricing",
-        "name": "Pricing | Garden of Eden Web Studio",
+        "name": "Small Business Website Pricing | Garden of Eden",
         "description": "Two website tiers with one deployment fee and $100 a month for upkeep. Tier 1 is $650, Tier 2 starts at $1,500, and student portfolios start at $75.",
         "isPartOf": { "@id": "https://gardenofeden-studio.com/#website" },
         "about": { "@id": "https://gardenofeden-studio.com/#organization" },
@@ -65,6 +65,42 @@
         ]
       },
       {
+        "@type": "Service",
+        "@id": "https://gardenofeden-studio.com/pricing#tier-1",
+        "name": "Tier 1 website",
+        "serviceType": "Web design",
+        "description": "A custom small business website with up to 5 pages and two rounds of revisions.",
+        "url": "https://gardenofeden-studio.com/pricing#tier-1",
+        "provider": { "@id": "https://gardenofeden-studio.com/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://gardenofeden-studio.com/pricing#tier-1",
+          "priceCurrency": "USD",
+          "priceSpecification": [
+            { "@type": "PriceSpecification", "name": "Deployment fee, paid once", "price": 650, "priceCurrency": "USD" },
+            { "@type": "UnitPriceSpecification", "name": "Monthly upkeep: domain, hosting, and small edits", "price": 100, "priceCurrency": "USD", "unitCode": "MON", "unitText": "month" }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://gardenofeden-studio.com/pricing#tier-2",
+        "name": "Tier 2 website",
+        "serviceType": "Web design",
+        "description": "Everything in Tier 1, plus a cinematic intro, interactive sections, and scroll transitions.",
+        "url": "https://gardenofeden-studio.com/pricing#tier-2",
+        "provider": { "@id": "https://gardenofeden-studio.com/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://gardenofeden-studio.com/pricing#tier-2",
+          "priceCurrency": "USD",
+          "priceSpecification": [
+            { "@type": "PriceSpecification", "name": "Deployment fee, paid once", "minPrice": 1500, "priceCurrency": "USD" },
+            { "@type": "UnitPriceSpecification", "name": "Monthly upkeep: domain, hosting, and small edits", "price": 100, "priceCurrency": "USD", "unitCode": "MON", "unitText": "month" }
+          ]
+        }
+      },
+      {
         "@type": "Organization",
         "@id": "https://gardenofeden-studio.com/#organization",
         "name": "Garden of Eden Web Studio",
@@ -73,7 +109,7 @@
         "email": "ejtyler@gardenofeden-studios.com",
         "telephone": "+1-803-846-5036",
         "address": { "@type": "PostalAddress", "addressRegion": "SC", "addressCountry": "US" },
-        "areaServed": "Worldwide",
+        "areaServed": [{ "@type": "State", "name": "South Carolina" }, "Worldwide"],
         "sameAs": [
           "https://www.instagram.com/notlijxh._/",
           "https://www.facebook.com/elijah.kornegay.7/",
