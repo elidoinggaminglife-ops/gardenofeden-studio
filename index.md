@@ -86,9 +86,9 @@ Sell products or take appointments online with Shopify, Squarespace, or WordPres
 
 Quote request forms, click-to-call buttons, and service area maps that turn visitors into calls and booked jobs.
 
-### Care plans
+### Monthly upkeep
 
-Monthly updates, new content, and maintenance, so your site stays current as your business grows.
+Your domain, hosting, and small edits, handled for $100 a month, so your site stays current as your business grows.
 
 [Explore all services](https://gardenofeden-studio.com/services)
 
@@ -129,7 +129,7 @@ No jargon. We explain your options so you can decide with confidence.
 
 ### Help after launch
 
-Questions after go-live? We answer them. Care plans are there if you want hands-off upkeep.
+Questions after go-live? We answer them. Monthly upkeep covers your domain, hosting, and small edits.
 
 ## Not sure where to start?
 

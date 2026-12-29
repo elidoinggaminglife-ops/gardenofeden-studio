@@ -1,6 +1,6 @@
 # Questions? We’ve got answers.
 
-> Answers to common questions about working with Garden of Eden Web Studio: getting started, the process, pricing and payments, features, care plans, and student portfolios.
+> Answers to common questions about working with Garden of Eden Web Studio: getting started, the process, pricing and payments, features, monthly upkeep, and student portfolios.
 
 FAQ
 
@@ -95,19 +95,19 @@ What it costs, how you pay, and what’s included.
 
 ### How much does a website cost?
 
-It depends on what you need. A Starter Site starts at $120, a Growth Site at $250, and an online store or booking site at $400. Student portfolios range from $75 to $200. [See pricing](https://gardenofeden-studio.com/pricing).
+It depends on what you need. A Tier 1 website is $650 to launch, and a Tier 2 website starts at $1,500. Both come with monthly upkeep at $100 a month. Student portfolios range from $75 to $200, with no monthly fee. [See pricing](https://gardenofeden-studio.com/pricing).
 
-### Why “starting at” prices? Will the price change?
+### Why does Tier 2 say “from”? Will the price change?
 
-Every business needs something a little different, so the starting price covers the package as listed. After your free review, you get a fixed quote in writing for exactly what you need, and that’s the price you pay. No hourly surprises.
+The Tier 2 price depends on your intro and the interactive features you choose. After your free review, you get a fixed quote in writing, and that’s the price you pay. No hourly surprises.
 
 ### How do payments work?
 
-Typically half up front to reserve your spot, and half at launch. Larger projects can be split into three payments.
+Typically half of the deployment fee up front to reserve your spot, and half at launch. Larger projects can be split into three payments. Monthly upkeep starts once your site is live.
 
 ### Are there ongoing costs after launch?
 
-You’ll pay your platform or hosting provider directly, usually around $15 to $40 a month depending on the platform, plus a domain name, often $15 to $25 a year. Care plans are optional and start at $25 a month.
+Yes. Every Tier 1 and Tier 2 website comes with monthly upkeep at $100 a month, which covers your domain, hosting, and small edits. If your site uses a paid platform, like Shopify for a store, you pay that company directly.
 
 ### Is a mobile-friendly, accessible design extra?
 
@@ -115,7 +115,7 @@ No. Every site is designed mobile-first and built to be accessible, from color c
 
 ### What add-ons are available?
 
-Copywriting, extra pages beyond your package, product uploads beyond the first 25, a logo refresh, landing pages for ads or promotions, and rush delivery. Each is quoted per project, so you only pay for what you use.
+An online store or booking, extra pages, copywriting, a logo refresh, landing pages for ads or promotions, and rush delivery. Each is quoted per project, so you only pay for what you use.
 
 Features
 
@@ -133,7 +133,7 @@ Every site gets a search-friendly setup: clear page titles and descriptions, a c
 
 ### Can I sell products or take bookings online?
 
-Yes. Our Store & Booking package, from $400, includes store setup on Shopify, Squarespace, or WordPress, up to 25 products or services loaded, payments, shipping, and tax setup, a booking calendar with reminders, and a training session for running your store.
+Yes. An online store or booking is an extra you can add to either tier, with its own quote. It includes setup on Shopify, Squarespace, or WordPress, payments, shipping, and tax setup, a booking calendar with reminders, and a training session for running your store.
 
 ### Which platform will my site be built on?
 
@@ -141,7 +141,7 @@ The one that fits your business: Shopify for online stores, Squarespace for simp
 
 ### Can I update the site myself?
 
-Yes. Every site comes with a walkthrough video so you can change text, photos, prices, and hours on your own. If you’d rather not, a care plan covers it.
+Yes. Every site comes with a walkthrough video so you can change text, photos, prices, and hours on your own. Or just send us the change: small edits are part of your monthly upkeep.
 
 ### I already have a website. Can you redesign it?
 
@@ -165,18 +165,13 @@ Yes. Your domain, your content, and your platform accounts are set up in your na
 
 We connect your domain, link your Google Business Profile, set up analytics, and go live. You get launch-day support and a walkthrough video for making simple edits yourself.
 
-### What are care plans?
+### What does monthly upkeep cover?
 
-Optional monthly plans for owners who’d rather not think about updates. Cancel any time.
-
-- **Basic Care, $25 a month:** software, plugin, and security updates, weekly backups, and uptime monitoring.
-- **Essential Care, $50–$70 a month:** everything in Basic, plus 1 hour of content edits each month, seasonal updates, a monthly performance report, and priority support. The price depends on the size of your site.
-
-[Compare care plans](https://gardenofeden-studio.com/pricing#care-plans).
+For $100 a month, we look after your domain and hosting and make small edits, like a new phone number, a new address, or new photos. Adding a section or redoing the site is new work, so it gets its own quote first. [See what’s covered](https://gardenofeden-studio.com/pricing#monthly-upkeep).
 
 ### What if I need help or changes later?
 
-Just get in touch. Care plans cover regular updates, and if you’re not on one, we’ll quote any changes before we start. Either way, we’re here to help your site grow as your business does.
+Just get in touch. Your monthly upkeep covers small edits, and we’ll quote anything bigger before we start. Either way, we’re here to help your site grow as your business does.
 
 For students
 

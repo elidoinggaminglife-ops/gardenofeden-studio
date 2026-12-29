@@ -50,7 +50,7 @@
   /* ---------- Phone layout: swipe hint under card rows ----------
      On phones, rows of cards scroll sideways (see styles.css); this little
      note tells people there's more. It's hidden on wider screens. */
-  Array.prototype.forEach.call(document.querySelectorAll('main .grid, main .pricing-grid, main .steps'), function (row) {
+  Array.prototype.forEach.call(document.querySelectorAll('main .grid, main .steps'), function (row) {
     if (row.children.length < 2) return;
     var hint = document.createElement('p');
     hint.className = 'swipe-hint';

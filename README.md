@@ -1,6 +1,6 @@
 # Garden of Eden Web Studio: website
 
-A static website (plain HTML, CSS, and a little JavaScript): 8 main pages (including an FAQ) plus a privacy policy and a 404 page. No build tools, frameworks, or external fonts, so it's fast and can be hosted almost anywhere.
+A static website (plain HTML, CSS, and a little JavaScript): 8 main pages (including an FAQ) plus a privacy policy and a 404 page. No build tools, frameworks, or fonts from other sites, so it's fast and can be hosted almost anywhere.
 
 ## Pages
 
@@ -10,7 +10,7 @@ A static website (plain HTML, CSS, and a little JavaScript): 8 main pages (inclu
 | `services.html` | Services | All 8 services (including student portfolios), "Accessible by design" section, platforms |
 | `work.html` | Work | 3 client projects (The BlackList Network, Chasser Le Papier, Upsrd Photography), then 3 concept case studies + a hidden case study template |
 | `process.html` | Process | 5 steps from discovery to launch, what you need from the client |
-| `pricing.html` | Pricing | 3 business packages, 2 student portfolio options, 2 care plans, add-ons, FAQ |
+| `pricing.html` | Pricing | 2 website tiers (with a playable Tier 2 demo), monthly upkeep and what it covers, 2 student portfolio options, extras, FAQ |
 | `faq.html` | FAQ | 34 common questions in 6 topics, each in a box that opens and closes. If you change an answer, change it in three places: its question box in `faq.html`, the FAQPage list in that page's `<head>`, and `faq.md`. |
 | `about.html` | About | Studio story, founder card, values, who you work with |
 | `contact.html` | Contact | Intake form (free mockup / site review), email, phone, socials |
@@ -18,6 +18,8 @@ A static website (plain HTML, CSS, and a little JavaScript): 8 main pages (inclu
 | `404.html` | Page not found | Shown by your host for broken links. Its links start with `/`, so it only looks right once the site is hosted. |
 
 Shared files: `css/styles.css`, `js/main.js`, `images/favicon.svg`, `images/apple-touch-icon.png` (iPhone home-screen icon), `images/og-image.png` (the picture shown when someone shares a link to the site), `sitemap.xml` (the list of pages for Google; add any new page to it), `robots.txt` (tells search engines they can visit the site and where the sitemap is).
+
+The pricing page also has its own `css/pricing.css` and `js/pricing.js`, a small demo typeface in `fonts/`, and pictures and a short film in `images/pricing/`. The orchard in the demo (Juniper Hill) is made up. The film only downloads when someone presses play.
 
 When you change `css/styles.css` or `js/main.js`, raise the number after `?v=` in its link on every page (for example from `css/styles.css?v=4` to `css/styles.css?v=5`). Browsers keep these files for up to a week, so without a new number, returning visitors still get the old version.
 
@@ -35,10 +37,10 @@ Search the project for `REPLACE` to find each spot.
 - [ ] **Contact form**: connect Formspree (see below). Until then, nobody's request reaches you.
 - [x] **Social links**: Instagram, Facebook, and LinkedIn
 - [x] **Founder card** on `about.html`, with your photo (`images/elijah.jpg`)
-- [x] **Share image**: each page's `og:image` tag points to `https://gardenofeden-studios.com/images/og-image.png`. If the domain ever changes, update that address on every page.
+- [x] **Share image**: each page's `og:image` tag points to `https://gardenofeden-studio.com/images/og-image.png`. If the domain ever changes, update that address on every page.
 - [ ] **Client sites** on `work.html`: add each site's live address (the commented-out "Visit the live site" links), and results or quotes once clients give them
 - [ ] **Privacy policy**: read `privacy.html` and make sure it matches how you handle people's information
-- [ ] **Prices** on `pricing.html`: adjust to your market. Starting prices also appear in the "Prices at a glance" box at the top of `pricing.html`, student portfolio prices on `services.html`, and prices in the answers on `faq.html` (and the `.md` copies of those pages), so change them together.
+- [ ] **Prices** on `pricing.html`: the deployment fees and the $100 monthly upkeep appear in the header card, the two tiers, the Monthly upkeep section, and the questions (plus the FAQPage list in the `<head>`). They are also in the answers on `faq.html`, the Monthly upkeep card on `index.html`, `services.html` (upkeep and student portfolio prices), and the budget choices on `contact.html`, and in the `.md` copies of those pages, so change them together.
 - [ ] **Platforms**: the site says you work with Shopify, Squarespace, and WordPress. Remove any you don't use.
 - [ ] **Promises**: check you're happy committing to a reply "within two business days", fixed quotes, two revision rounds, and 3 to 6 week timelines
 
@@ -61,7 +63,7 @@ Until you do, submitting the form shows a friendly message asking people to emai
 
 ## Images
 
-The concept mockups are built in HTML/CSS, so the only photo on the site is the founder photo on `about.html` (`images/elijah.jpg`, 384×384, shown as a 136px circle). To swap it, crop the new photo to a square with your face in the middle, save it over `images/elijah.jpg`, and update the `alt` text. When you add images:
+The concept mockups are built in HTML/CSS, and the pricing page uses 3D illustrations, so the only photo on the site is the founder photo on `about.html` (`images/elijah.jpg`, 384×384, shown as a 136px circle). To swap it, crop the new photo to a square with your face in the middle, save it over `images/elijah.jpg`, and update the `alt` text. When you add images:
 
 - Export as `.webp` (or compressed `.jpg`), around 1200–1600px wide at most.
 - Always write alt text that describes what's shown ("Student demonstrating a solar-powered rover"), never a file name.
@@ -77,7 +79,7 @@ Any static host works. Easy free options:
 
 Then connect your domain and update your Google Business Profile with the new link.
 
-Finally, help Google find the site: go to [Google Search Console](https://search.google.com/search-console), add `gardenofeden-studios.com`, verify you own it (it walks you through this), then open **Sitemaps** and submit `sitemap.xml`.
+Finally, help Google find the site: go to [Google Search Console](https://search.google.com/search-console), add `gardenofeden-studio.com`, verify you own it (it walks you through this), then open **Sitemaps** and submit `sitemap.xml`.
 
 ## Accessibility built in
 

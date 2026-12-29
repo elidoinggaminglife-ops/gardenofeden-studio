@@ -46,7 +46,7 @@ How your site grows
    **You get**
    - Launch-day support
    - A walkthrough video for editing your site
-   - An optional care plan for ongoing updates
+   - Monthly upkeep for your domain, hosting, and small edits
 
 Your part
 

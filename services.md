@@ -1,6 +1,6 @@
 # Everything a small business website needs. Nothing it doesn’t.
 
-> Custom website design, online stores and booking, lead generation, student portfolios, and ongoing care plans. Accessible by design.
+> Custom website design, online stores and booking, lead generation, student portfolios, and monthly upkeep. Accessible by design.
 
 Services
 
@@ -15,7 +15,7 @@ Jump to a service
 - [Trust builders](https://gardenofeden-studio.com/services#trust)
 - [Email & social](https://gardenofeden-studio.com/services#email-social)
 - [Student portfolios](https://gardenofeden-studio.com/services#student-portfolios)
-- [Care plans](https://gardenofeden-studio.com/services#care-plans)
+- [Monthly upkeep](https://gardenofeden-studio.com/services#monthly-upkeep)
 
 ## Custom website design & build
 
@@ -26,7 +26,7 @@ A professional site designed around your business and your customers, from a few
 ### What’s included
 
 - Custom, mobile-first design that matches your brand
-- As many pages as you need, from 3 to 30+
+- Up to 5 pages, with more added by quote
 - Search-friendly setup: page titles, descriptions, and clean structure Google can read
 - Easy-to-edit content, so simple changes don’t need a developer
 - Speed tuning and image compression on every page
@@ -123,20 +123,20 @@ $100–$200
 - One simple link to put on every application
 - Fast, accessible, and easy to update as you add new work
 
-## Ongoing care plans
+## Monthly upkeep
 
-Small businesses change fast: new services, new prices, seasonal hours. A care plan keeps your site current and secure without you lifting a finger.
+Small businesses change: a new phone number, a new address, new photos. Monthly upkeep keeps your site current without you lifting a finger.
 
 **Great for:** owners who would rather run their business than their website.
 
-[See care plan pricing](https://gardenofeden-studio.com/pricing#care-plans)
+[See what upkeep covers](https://gardenofeden-studio.com/pricing#monthly-upkeep)
 
 ### What’s included
 
-- Content updates and new pages
-- Software, plugin, and security updates
-- Regular backups and uptime monitoring
-- A quick monthly check-in
+- Your domain and hosting
+- Small edits, like a new phone number, a new address, or new photos
+- The same $100 a month for Tier 1 and Tier 2
+- A written quote first for anything bigger
 
 Included on every site
 

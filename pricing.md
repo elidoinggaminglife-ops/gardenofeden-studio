@@ -1,98 +1,87 @@
-# Clear, upfront pricing.
+# One fee to launch. $100 a month to keep it growing.
 
-> Clear starting prices for small business websites, online stores and booking sites, and student portfolios, plus monthly care plans. Every project gets a fixed quote.
+> Two website tiers with one deployment fee and $100 a month for upkeep. Tier 1 is $650, Tier 2 starts at $1,500, and student portfolios start at $75.
 
 Pricing
 
-Every business is different, so these are starting prices. After your free review, you’ll get a fixed quote in writing. No hourly surprises.
+You pay a deployment fee once, and we design, build, and launch your website. After that, monthly upkeep covers your domain, hosting, and small edits.
 
 Prices at a glance
 
-- [Starter Site from $120](https://gardenofeden-studio.com/pricing#pkg-starter)
-- [Growth Site from $250](https://gardenofeden-studio.com/pricing#pkg-growth)
-- [Store & Booking from $400](https://gardenofeden-studio.com/pricing#pkg-store)
-- [Student portfolios from $75](https://gardenofeden-studio.com/pricing#student-portfolios)
-- [Care plans from $25 /mo](https://gardenofeden-studio.com/pricing#care-plans)
+- [Tier 1: $650 deployment fee, paid once](https://gardenofeden-studio.com/pricing#tier-1)
+- [Tier 2: from $1,500 deployment fee, paid once](https://gardenofeden-studio.com/pricing#tier-2)
+- [Monthly upkeep: $100 a month, for every Tier 1 and Tier 2 website](https://gardenofeden-studio.com/pricing#monthly-upkeep)
+- [Student portfolios: from $75, with no monthly fee](https://gardenofeden-studio.com/pricing#student-portfolios)
 
-Every project gets a fixed quote in writing before any work starts.
+## One business, built two ways
 
-## Website packages
+The page shows Juniper Hill, an orchard we made up, as a Tier 1 website and as a Tier 2 website, so you can compare.
 
-### Starter Site
+### Tier 1
 
-For new businesses and service providers who need a professional presence, fast.
+A custom website that gets you found, trusted, and called.
 
-Starting at
+**$650** deployment fee, paid once, then $100 a month for upkeep
 
-$120
-
-- Up to 5 pages
-- Custom, mobile-first design
-- Contact form and click-to-call
-- Search-friendly setup
-- Google Business Profile link
+- Up to 5 pages, designed for your business
+- Works on phones, tablets, and computers
+- Quote or contact form and click-to-call
+- Photo gallery, reviews, and a map to your door
+- Set up for Google, with a link to your Business Profile
 - Accessibility checks
 - Two rounds of revisions
 
-[Get started](https://gardenofeden-studio.com/contact)
+[Start with Tier 1](https://gardenofeden-studio.com/contact)
 
-Most popular
+### Tier 2
 
-### Growth Site
+A high-end website people remember after they leave.
 
-For established businesses that want more calls, quote requests, and bookings.
+**From $1,500** deployment fee, paid once, then $100 a month for upkeep
 
-Starting at
+Everything in Tier 1, plus:
 
-$250
+- **A cinematic intro.** A short film plays before the homepage and shows what your business stands for.
+- **Scroll transitions.** Every section arrives in its own way, so the site moves like one story.
+- **Interactive features throughout.** Visitors get things to press, play with, and explore.
+- **Comfort built in.** There’s a skip button, plus a calmer version for anyone who turns motion off.
 
-Everything in Starter, plus:
+[Start with Tier 2](https://gardenofeden-studio.com/contact)
 
-- Up to 12 pages
-- A page for each service or product line
-- Quote request forms
-- Gallery, reviews, and FAQ sections
-- Service area map
-- Email signup and Instagram feed
+## Monthly upkeep
 
-[Get started](https://gardenofeden-studio.com/contact)
+$100 / month
 
-### Store & Booking
+Every Tier 1 and Tier 2 website comes with it. We look after your domain and hosting and make small edits when something changes, so you can get back to running your business.
 
-For businesses that sell products or take appointments online.
+**The simple rule:** changing what’s already on your site is covered. Building something new gets its own quote.
 
-Starting at
+### Covered
 
-$400
+- Your domain and hosting
+- “We have a new phone number.”
+- “We’re moving. Here’s the new address.”
+- “Can you put up these new photos?”
 
-Everything in Growth, plus:
+### Needs a new quote
 
-- Shopify, Squarespace, or WordPress store setup
-- Up to 25 products or services loaded
-- Accessible product options and checkout
-- Payments, shipping, and tax setup
-- Booking calendar with reminders
-- A training session for running your store
+- “Can we add a section for catering?”
+- “We want to sell online now.”
+- “Let’s redo the whole website.”
 
-[Get started](https://gardenofeden-studio.com/contact)
+You’ll see the price in writing before we start.
 
-Platform fees (like a Shopify or Squarespace plan) and your domain name are paid directly to those providers, so you always own your accounts.
+## Student portfolios
 
-For students
+A polished place to show your work to colleges, scholarship committees, and employers. One price, with no monthly fee.
 
-## Academic portfolios
-
-A polished place to show your work to colleges, scholarship committees, and employers.
-
-### Standard Portfolio
-
-A clean, one-page portfolio that’s quick to launch.
-
-Price range
+### Standard
 
 $75–$85
 
-- One page: about you, your work, and how to reach you
+A clean, one-page portfolio that’s quick to launch.
+
+- About you, your work, and how to reach you
 - Your resume as a download
 - Links to LinkedIn, GitHub, Behance, and more
 - Accessibility checks
@@ -100,16 +89,13 @@ $75–$85
 
 [Get started](https://gardenofeden-studio.com/contact)
 
-### Fully Responsive Portfolio
-
-A custom, multi-page portfolio designed for every screen.
-
-Price range
+### Fully Responsive
 
 $100–$200
 
-Everything in Standard, plus:
+A custom, multi-page portfolio designed for every screen.
 
+- Everything in Standard
 - Custom design, tested on phones, tablets, and laptops
 - A page for each project, with the story behind it
 - Galleries for art, photos, video, or writing
@@ -117,79 +103,50 @@ Everything in Standard, plus:
 
 [Get started](https://gardenofeden-studio.com/contact)
 
-Care plans
-
-## Keep your site fresh, secure, and working
-
-Optional monthly plans for owners who’d rather not think about updates. Cancel any time.
-
-### Basic Care
-
-Your site kept safe, backed up, and running.
-
-$25 / month
-
-- Software, plugin, and security updates
-- Weekly backups
-- Uptime monitoring
-
-[Ask about Basic Care](https://gardenofeden-studio.com/contact)
-
-### Essential Care
-
-For sites that change often. The price depends on the size of your site.
-
-$50–$70 / month
-
-Everything in Basic, plus:
-
-- 1 hour of content edits each month
-- Seasonal updates: hours, prices, and promos
-- A monthly performance report
-- Priority support
-
-[Ask about Essential Care](https://gardenofeden-studio.com/contact)
-
-Add-ons
-
 ## Extras when you need them
 
-Quoted per project, so you only pay for what you use.
+Add any of these to either tier. Each one gets its own quote, so you only pay for what you use.
 
-- **Copywriting** We write the words for your pages.
-- **Extra pages** Beyond your package’s page count.
-- **Product uploads** Beyond the first 25 products.
-- **Logo refresh** A cleaned-up logo that works on the web.
-- **Landing pages** For ads, promotions, or seasonal offers.
-- **Rush delivery** When you need to launch sooner.
+- **Online store or booking:** Sell products or take appointments, set up so you can run it.
+- **Extra pages:** When five isn’t enough.
+- **Copywriting:** We write the words for your pages.
+- **Logo refresh:** A cleaned-up logo that works on the web.
+- **Landing pages:** For ads, promotions, or seasonal offers.
+- **Rush delivery:** When you need to launch sooner.
 
-Questions
+## Pricing questions
 
-## Pricing FAQ
+**What will my first year cost?**
 
-**Why “starting at” prices?**
+Tier 1 is $650 to launch plus $100 a month, so $1,850 for a full 12 months. Tier 2 starts at $1,500 to launch plus the same $100 a month, so from $2,700. Extras are only added if you ask for them.
 
-Every business needs something a little different. The starting price covers the package as listed. After your free review, you’ll get a fixed quote for exactly what you need, and that’s the price you pay.
+**Is the monthly upkeep required?**
+
+Yes, it comes with every Tier 1 and Tier 2 website. It covers your domain, your hosting, and any small edits you need. Student portfolios don’t have a monthly fee.
+
+**What counts as a small edit?**
+
+A change to something that’s already on your site, like a new phone number, a new address, or new photos. Adding a section or redoing the site is new work, so it gets its own quote.
+
+**Why does Tier 2 say “from”?**
+
+The price depends on your intro and the interactive features you choose. After your free review, you’ll get a fixed quote in writing, and that’s the price you pay.
+
+**Are there any other costs?**
+
+If your site uses a paid platform, like Shopify for a store, you pay that company directly. We’ll tell you about any cost like that before you decide.
 
 **Do I own my website?**
 
-Yes. Your domain, your content, and your platform accounts are set up in your name. If you ever want to move on, you take everything with you.
-
-**Are there ongoing costs?**
-
-You’ll pay your platform or hosting provider directly, usually somewhere around $15 to $40 a month depending on the platform, plus a domain name, often $15 to $25 a year. Care plans are optional.
+Yes. Your domain, your content, and any platform accounts are set up in your name. If you ever want to move on, you take everything with you.
 
 **How do payments work?**
 
-Typically half up front to reserve your spot, and half at launch. Larger projects can be split into three payments.
+Typically half of the deployment fee up front to reserve your spot, and half at launch. Larger projects can be split into three payments. Monthly upkeep starts once your site is live.
 
 **How long does it take?**
 
-Most sites launch in 3 to 6 weeks. Stores with lots of products can take a little longer. The biggest factor is usually how quickly content (photos and text) comes together, and we help with that.
-
-**Can I update the site myself?**
-
-Yes. Every site comes with a walkthrough so you can change text, photos, prices, and hours on your own. If you’d rather not, a care plan covers it.
+Most sites launch in 3 to 6 weeks. Tier 2 sites can take a little longer, because the intro and transitions are made just for you. Your quote includes a launch date.
 
 **I already have a website. Can you redesign it?**
 
@@ -199,9 +156,9 @@ Absolutely. We’ll keep your domain, carry over what’s working, and redirect 
 
 No. Accessibility is built into every site we make, from color contrast to keyboard-friendly forms. [Learn what’s included](https://gardenofeden-studio.com/services#accessibility).
 
-## Get a fixed quote for your project
+## See yours before you pay for it
 
-Start with a free site review or homepage mockup. You’ll see the plan and the price before you commit.
+Start with a free homepage mockup, or a review of the site you have now. You’ll see the plan and the price before you commit.
 
 [Get a free mockup](https://gardenofeden-studio.com/contact)
 
