@@ -144,6 +144,10 @@ Yes. Your domain, your content, and any platform accounts are set up in your nam
 
 Typically half of the deployment fee up front to reserve your spot, and half at launch. Larger projects can be split into three payments. Monthly upkeep starts once your site is live.
 
+**What happens if I miss a monthly payment?**
+
+You have 30 days to pay a missed monthly upkeep fee. If it still isn’t paid by your next payment date, we’ll have to take your website down.
+
 **How long does it take?**
 
 Most sites launch in 3 to 6 weeks. Tier 2 sites can take a little longer, because the intro and transitions are made just for you. Your quote includes a launch date.

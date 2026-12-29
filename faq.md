@@ -109,6 +109,10 @@ Typically half of the deployment fee up front to reserve your spot, and half at 
 
 Yes. Every Tier 1 and Tier 2 website comes with monthly upkeep at $100 a month, which covers your domain, hosting, and small edits. If your site uses a paid platform, like Shopify for a store, you pay that company directly.
 
+### What happens if I miss a monthly payment?
+
+You have 30 days to pay a missed monthly upkeep fee. If it still isn’t paid by your next payment date, we’ll have to take your website down.
+
 ### Is a mobile-friendly, accessible design extra?
 
 No. Every site is designed mobile-first and built to be accessible, from color contrast to keyboard-friendly forms, at no extra cost. [Learn what’s included](https://gardenofeden-studio.com/services#accessibility).
