@@ -40,7 +40,7 @@ Search the project for `REPLACE` to find each spot.
 - [x] **Share image**: each page's `og:image` tag points to `https://gardenofeden-studio.com/images/og-image.png`. If the domain ever changes, update that address on every page.
 - [ ] **Client sites** on `work.html`: add each site's live address (the commented-out "Visit the live site" links), and results or quotes once clients give them
 - [ ] **Privacy policy**: read `privacy.html` and make sure it matches how you handle people's information
-- [ ] **Prices** on `pricing.html`: the deployment fees and the $100 monthly upkeep appear in the header card, the two tiers, the Monthly upkeep section, and the questions (plus the FAQPage list in the `<head>`). They are also in the answers on `faq.html`, the Monthly upkeep card on `index.html`, `services.html` (upkeep and student portfolio prices), and the budget choices on `contact.html`, and in the `.md` copies of those pages, so change them together.
+- [ ] **Prices** on `pricing.html`: the deployment fees and the $100 monthly upkeep appear in the header card, the two tiers, the Monthly upkeep section, the client agreement (late fee and 40-day domain protection), and the questions (plus the FAQPage list in the `<head>`). They are also in the answers on `faq.html`, the Monthly upkeep card on `index.html`, `services.html` (upkeep and student portfolio prices), and the budget choices on `contact.html`, and in the `.md` copies of those pages, so change them together.
 - [ ] **Platforms**: the site says you work with Shopify, Squarespace, and WordPress. Remove any you don't use.
 - [ ] **Promises**: check you're happy committing to a reply "within two business days", fixed quotes, two revision rounds, and 3 to 6 week timelines
 

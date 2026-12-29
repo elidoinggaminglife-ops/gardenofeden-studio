@@ -71,6 +71,15 @@ Every Tier 1 and Tier 2 website comes with it. We look after your domain and hos
 
 You’ll see the price in writing before we start.
 
+### Client agreement
+
+The terms that come with your $100 a month.
+
+- **You own your domain:** It belongs to you, and keeping it active is part of what your monthly fee pays for.
+- **The rest of your fee:** It covers your hosting and any small edits we make for you.
+- **If you miss a payment:** Your domain stays protected for 40 days, so you have time to catch up.
+- **Late fee:** A missed payment adds a late fee of $15 to $25.
+
 ## Student portfolios
 
 A polished place to show your work to colleges, scholarship committees, and employers. One price, with no monthly fee.
@@ -146,7 +155,7 @@ Typically half of the deployment fee up front to reserve your spot, and half at 
 
 **What happens if I miss a monthly payment?**
 
-You have 30 days to pay a missed monthly upkeep fee. If it still isn’t paid by your next payment date, we’ll have to take your website down.
+Your domain stays protected for 40 days, so you have time to catch up. A late fee of $15 to $25 applies.
 
 **How long does it take?**
 
